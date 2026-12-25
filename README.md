@@ -10,11 +10,11 @@
 | Role | Third-year project aircraft; one of three team builds (HW-610/620/630) |
 | Program | Third-year HW-6XX project — rebuilt from the HW-600 project |
 | Flight controller | Pixhawk 6X (exact variant TBC) |
-| Standards | Built to the third-year `payload-standard` and `avionics-plate-standard` |
+| Standards | Built to the third-year `avionics-standards` (combined payload + avionics plate standards) |
 | Built? | Yes (TBC details) |
 | Current condition / location | TBC — not yet inventoried |
 | Revival status | None recorded |
-| Related repos | `hw-600` (base airframe), `payload-standard`, `avionics-plate-standard`, `avionics-plate`, `hw-610`, `hw-620` |
+| Related repos | `hw-600` (base airframe), `avionics-standards`, `avionics-plate`, `hw-610`, `hw-620` |
 
 ## What it was
 
